@@ -38,8 +38,8 @@ A multi-section marketing website for a software development company. Built with
 No installation required. Just clone the repo and open `index.html` in your browser.
 
 ```bash
-git clone https://github.com/hafidhdark-cmyk/ApexcifyTechnologys_WebsiteProject.git
-cd ApexcifyTechnologys_WebsiteProject
+git clone https://github.com/hafidhdark-cmyk/ApexcifyTechnologys_Apexcifywebsite.git
+cd Apexcify
 open index.html
 ```
 
